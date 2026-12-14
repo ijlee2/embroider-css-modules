@@ -56,7 +56,7 @@
     "@glint/ember-tsc": "^1.14.6",
     "@glint/template": "^1.11.2",
     "@glint/tsserver-plugin": "^2.7.19",
-    "@shared-configs/eslint-config-ember": "workspace:*",
+    "@shared-configs/eslint-ember": "workspace:*",
     "@shared-configs/prettier": "workspace:*",
     "@shared-configs/stylelint": "workspace:*",
     "@shared-configs/testem": "workspace:*",
