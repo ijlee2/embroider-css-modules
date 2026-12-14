@@ -1,5 +1,11 @@
 # my-v1-app
 
+## 1.3.4
+
+### Patch Changes
+
+- [#274](https://github.com/ijlee2/embroider-css-modules/pull/274) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 1.3.3
 
 ### Patch Changes

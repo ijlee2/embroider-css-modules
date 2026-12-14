@@ -1,5 +1,11 @@
 # ember-codemod-remove-ember-css-modules
 
+## 4.1.10
+
+### Patch Changes
+
+- [#274](https://github.com/ijlee2/embroider-css-modules/pull/274) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.1.9
 
 ### Patch Changes

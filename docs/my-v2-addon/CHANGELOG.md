@@ -1,5 +1,11 @@
 # my-v2-addon
 
+## 1.9.4
+
+### Patch Changes
+
+- [#274](https://github.com/ijlee2/embroider-css-modules/pull/274) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 1.9.3
 
 ### Patch Changes

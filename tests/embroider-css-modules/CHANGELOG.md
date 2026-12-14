@@ -1,5 +1,11 @@
 # test-app-for-embroider-css-modules
 
+## 2.5.4
+
+### Patch Changes
+
+- [#274](https://github.com/ijlee2/embroider-css-modules/pull/274) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 2.5.3
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # type-css-modules
 
+## 3.2.15
+
+### Patch Changes
+
+- [#274](https://github.com/ijlee2/embroider-css-modules/pull/274) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 3.2.14
 
 ### Patch Changes
